@@ -1,0 +1,31 @@
+# ---------------------------------------------------
+# Restricted Data Files (DO NOT UPLOAD)
+# ---------------------------------------------------
+2_IndigenousVoters_2025_CSV_100297_GENERAL.csv
+1_IndigenousVoters_2025_Data_Dictionary_100297_GENERAL.xlsx
+1_IndigenouseVoters_Report_100297.pdf
+Indigenous_Voters_pp.csv
+
+# Ignore all datasets just to be safe
+*.csv
+*.xlsx
+*.dat
+
+# ---------------------------------------------------
+# R / RStudio Environment Files
+# ---------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+.Rproj.user/
+
+# ---------------------------------------------------
+# Python / Jupyter / OS (If applicable)
+# ---------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
